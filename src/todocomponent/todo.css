@@ -1,0 +1,41 @@
+
+.todo {
+  background: #f0f0f0;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.todo span {
+  flex-grow: 1;
+  word-break: break-word;
+}
+
+.todo.completed span {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.todo input[type="text"] {
+  flex-grow: 1;
+  padding: 5px;
+  margin-right: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.todo button {
+  background: none;
+  border: none;
+  margin-left: 6px;
+  cursor: pointer;
+  color: #666;
+  transition: color 0.2s;
+}
+
+.todo button:hover {
+  color: #000;
+}
